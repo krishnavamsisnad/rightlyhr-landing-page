@@ -16,30 +16,30 @@ const PRIMARY_FAQS: FAQItem[] = [
   {
     question: "Can RightlyHR adapt to our company's HR processes?",
     answer:
-      "Yes. RightlyHR is flexible and configurable, allowing organizations to structure onboarding, leave policies, approvals, review cycles, and role-based workflows to match their business requirements.",
+      "Yes. RightlyHR offers configurable workflows, approval processes, policies and dashboards to accommodate your organization's requirements.",
   },
   {
     question: "Does RightlyHR support employee self-service?",
     answer:
-      "Yes. RightlyHR provides Employee Self Service capabilities that allow employees to access and manage their information, leave requests, attendance records, documents, and approvals independently.",
+      "Yes. Employees can access their information, manage documents, submit requests, apply for leave and track approvals based on their assigned permissions.",
   },
 ];
 
 const EXTRA_FAQS: FAQItem[] = [
   {
-    question: "Can RightlyHR provide a single source of truth for employee information?",
+    question: "How does AI improve HR operations in RightlyHR?",
     answer:
-      "Yes. RightlyHR provides a centralized Employee Info module where organizations maintain employee records in one place with role and permission based access.",
+      "RightlyHR incorporates AI-powered capabilities and intelligent automation to reduce repetitive work, improve workforce insights and support better HR decisions.",
   },
   {
-    question: "Can RightlyHR manage the employee lifecycle from Pre Onboarding to Onboarding?",
+    question: "Can managers track employee performance through RightlyHR?",
     answer:
-      "Yes. RightlyHR supports Pre Onboarding and Onboarding, enabling HR teams to collect documents, assign onboarding tasks, and streamline every step before and during joining.",
+      "Yes. Managers can use performance management capabilities to track goals, KRAs, KPIs, feedback, performance reviews and employee development.",
   },
   {
-    question: "Can managers and HR track employee absences and workforce availability?",
+    question: "Can RightlyHR grow with our organization?",
     answer:
-      "Yes. RightlyHR provides real-time visibility into attendance, leave balances, approvals, and team availability through unified dashboards and reports.",
+      "Yes. RightlyHR offers configurable features and connected workforce management capabilities designed to support changing business requirements as your organization grows.",
   },
 ];
 
@@ -168,7 +168,7 @@ export default function FaqSection() {
           <div className="col-12 col-lg-5 d-flex flex-column align-items-center align-items-lg-start text-center text-lg-start align-self-center">
             <h2 className="rhr-faq-title mb-3">
               <span className="rhr-faq-title-line1 justify-content-center justify-content-lg-start">
-                <span>Got Questions about</span>
+                <span>Got Questions About</span>
                 <svg
                   className="rhr-faq-sparkle"
                   width="26"

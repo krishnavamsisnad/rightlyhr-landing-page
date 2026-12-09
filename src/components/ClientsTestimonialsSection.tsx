@@ -84,8 +84,8 @@ export default function ClientsTestimonialsSection() {
               <Image
                 src={prevItem.avatarSrc}
                 alt={prevItem.name}
-                width={54}
-                height={54}
+                width={60}
+                height={60}
                 className="rhr-client-avatar rhr-client-avatar-side"
               />
               <div className="rhr-client-name mt-2">{prevItem.name}</div>
@@ -106,8 +106,8 @@ export default function ClientsTestimonialsSection() {
               <Image
                 src={activeItem.avatarSrc}
                 alt={activeItem.name}
-                width={60}
-                height={60}
+                width={68}
+                height={68}
                 className="rhr-client-avatar"
               />
               <div className="rhr-client-name mt-2">{activeItem.name}</div>
@@ -140,8 +140,8 @@ export default function ClientsTestimonialsSection() {
               <Image
                 src={nextItem.avatarSrc}
                 alt={nextItem.name}
-                width={54}
-                height={54}
+                width={60}
+                height={60}
                 className="rhr-client-avatar rhr-client-avatar-side"
               />
               <div className="rhr-client-name mt-2">{nextItem.name}</div>

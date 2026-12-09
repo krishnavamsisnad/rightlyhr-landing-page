@@ -88,6 +88,7 @@ body {
 }
 
 @media (min-width: 576px) {
+
   .rhr-contact-link,
   .rhr-cta-red-btn {
     font-size: 0.875rem;
@@ -277,21 +278,25 @@ body {
    Trusted Companies Marquee Section
    ========================================================================== */
 .rhr-trusted-section {
-  background-color: #eef1fc;
+  background-color: #ffffff;
+}
+
+.rhr-trusted-heading-wrap {
+  display: inline-block;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0 2.5rem 0.75rem;
 }
 
 .rhr-trusted-heading {
   font-size: 1.0625rem;
-  font-weight: 600;
-  background: linear-gradient(90deg, #283882 0%, #533873 50%, #813557 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-weight: 500;
+  color: #1e293b;
 }
 
 .rhr-marquee-wrap {
   position: relative;
   overflow: hidden;
+  width: 100%;
 }
 
 .rhr-marquee-fade-left,
@@ -299,25 +304,26 @@ body {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 56px;
+  width: 48px;
   z-index: 2;
   pointer-events: none;
 }
 
 .rhr-marquee-fade-left {
   left: 0;
-  background: linear-gradient(90deg, #eef1fc 0%, rgba(238, 241, 252, 0) 100%);
+  background: linear-gradient(90deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
 }
 
 .rhr-marquee-fade-right {
   right: 0;
-  background: linear-gradient(270deg, #eef1fc 0%, rgba(238, 241, 252, 0) 100%);
+  background: linear-gradient(270deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
 }
 
 @media (min-width: 576px) {
+
   .rhr-marquee-fade-left,
   .rhr-marquee-fade-right {
-    width: 112px;
+    width: 96px;
   }
 }
 
@@ -350,6 +356,7 @@ body {
   0% {
     transform: translateX(0%);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -359,12 +366,14 @@ body {
   0% {
     transform: translateX(-50%);
   }
+
   100% {
     transform: translateX(0%);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .rhr-marquee-left,
   .rhr-marquee-right {
     animation: none;
@@ -372,10 +381,10 @@ body {
 }
 
 .rhr-logo-badge {
-  height: 48px;
+  height: 52px;
   flex-shrink: 0;
-  padding: 0 1.25rem;
-  opacity: 0.9;
+  padding: 0 1.5rem;
+  opacity: 0.94;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
@@ -386,7 +395,13 @@ body {
 
 @media (min-width: 576px) {
   .rhr-logo-badge {
-    padding: 0 1.75rem;
+    padding: 0 2.25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .rhr-logo-badge {
+    padding: 0 2.75rem;
   }
 }
 
@@ -919,7 +934,7 @@ body {
   color: #1e293b;
 }
 
-.rhr-role-list li + li {
+.rhr-role-list li+li {
   margin-top: 0.25rem;
 }
 
@@ -938,7 +953,7 @@ body {
   position: absolute;
   inset: 0;
   background: url("/sections-background-images/clients-section.png") center / cover no-repeat;
-  opacity: 0.05;
+  opacity: 0.08;
   pointer-events: none;
   user-select: none;
   z-index: 0;
@@ -957,8 +972,9 @@ body {
 
 .rhr-clients-stage {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
+  padding-top: 0.75rem;
 }
 
 .rhr-client-slide {
@@ -975,7 +991,7 @@ body {
 
 .rhr-client-slide-active {
   width: 100%;
-  max-width: 470px;
+  max-width: 594.91px;
   z-index: 3;
 }
 
@@ -984,52 +1000,80 @@ body {
     display: flex;
     flex: 1 1 0%;
     max-width: 455px;
+    transform: translateY(20px);
     z-index: 1;
     opacity: 0.98;
   }
 
   .rhr-client-slide-side:hover {
-    transform: translateY(-4px);
+    transform: translateY(14px);
     opacity: 1;
   }
 
   .rhr-client-slide-active {
-    flex: 1.2 1 0%;
-    max-width: 530px;
-    margin-left: -40px;
-    margin-right: -40px;
+    flex: 0 0 470px;
+    max-width: 560px;
+    margin-left: -34px;
+    margin-right: -34px;
+    transform: translateY(-10px);
     z-index: 3;
+  }
+}
+
+@media (min-width: 1200px) {
+  .rhr-client-slide-side {
+    max-width: 485px;
+  }
+
+  .rhr-client-slide-active {
+    flex: 0 0 560px;
+    width: 560px;
+    margin-left: -38px;
+    margin-right: -38px;
   }
 }
 
 .rhr-client-card {
   position: relative;
   width: 100%;
-  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 
 .rhr-client-card-active {
+  min-height: 285px;
+  border-radius: 24px;
+  padding: 2.1rem 2.6rem 2.75rem;
   background: linear-gradient(105deg, rgba(34, 61, 135, 0.92) 0%, rgba(114, 54, 96, 0.94) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0px 0px 39.96px 0px #FFFFFF99;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0px 0px 27.23px 0px #FFFFFF;
   backdrop-filter: blur(10px);
-  padding: 2.35rem 2rem 3rem;
+}
+
+@media (max-width: 575.98px) {
+  .rhr-client-card-active {
+    min-height: 245px;
+    padding: 1.75rem 1.4rem 2.5rem;
+  }
 }
 
 .rhr-client-card-side {
+  min-height: 262px;
+  border-radius: 20px;
+  padding: 1.85rem 2.25rem 2.5rem;
   background: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  box-shadow: 0px 14px 36px rgba(10, 17, 56, 0.2);
-  padding: 2rem 1.75rem 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0px 0px 25.78px 0px #112E811A;
 }
 
 .rhr-client-quote-mark {
   position: absolute;
-  top: 0.6rem;
-  right: 1.15rem;
+  top: 0.45rem;
+  right: 1.25rem;
   font-family: Georgia, serif;
-  font-size: 4.25rem;
+  font-size: 4rem;
   line-height: 1;
   pointer-events: none;
   user-select: none;
@@ -1046,31 +1090,31 @@ body {
 .rhr-client-quote-active {
   position: relative;
   z-index: 1;
-  color: #ffffff;
-  font-size: 0.875rem;
-  line-height: 1.65;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  line-height: 1.58;
   margin-bottom: 0;
 }
 
 .rhr-client-quote-side {
   position: relative;
   z-index: 1;
-  color: #334155;
-  font-size: 0.78rem;
-  line-height: 1.6;
+  color: #5E5E5E;
+  font-size: 0.84rem;
+  line-height: 1.55;
   margin-bottom: 0;
 }
 
 .rhr-client-author {
   position: relative;
   z-index: 4;
-  margin-top: -30px;
+  margin-top: -34px;
   text-align: center;
 }
 
 .rhr-client-avatar {
-  width: 60px;
-  height: 60px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   object-fit: cover;
   object-position: top center;
@@ -1080,8 +1124,8 @@ body {
 }
 
 .rhr-client-avatar-side {
-  width: 54px;
-  height: 54px;
+  width: 60px;
+  height: 60px;
 }
 
 .rhr-client-name {
@@ -1127,6 +1171,448 @@ body {
 .rhr-client-dot-active {
   width: 24px;
   background: #ffffff;
+}
+
+/* ==========================================================================
+   Find the Right Plan for Your Team (Pricing Calculator Section)
+   ========================================================================== */
+.rhr-pricing-section {
+  background: linear-gradient(90deg,
+      rgba(34, 61, 135, 0.08) 0%,
+      rgba(234, 54, 44, 0.08) 248.85%);
+  padding: clamp(48px, 5.5vw, 80px) 0;
+}
+
+.rhr-pricing-heading {
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: #2A2A2A;
+  line-height: 1.22;
+}
+
+.rhr-pricing-heading-accent {
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rhr-pricing-subtitle {
+  color: #5e5e5e;
+  font-size: 0.9375rem;
+}
+
+.rhr-pricing-panel {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid rgba(34, 61, 135, 0.08);
+  box-shadow: 0 12px 34px rgba(17, 46, 129, 0.06);
+  padding: 1.5rem;
+  height: 100%;
+}
+
+@media (min-width: 576px) {
+  .rhr-pricing-panel {
+    padding: 1.75rem;
+  }
+}
+
+.rhr-pricing-field-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #9D9D9D;
+}
+
+.rhr-pricing-value-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #223D87;
+}
+
+.rhr-plan-card {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+  border: 1.54px solid #E8EDF7;
+  border-radius: 12px;
+  padding: 0.85rem 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  height: 100%;
+}
+
+.rhr-plan-card-active {
+  border: 2.19px solid transparent;
+  background:
+    linear-gradient(90deg, rgba(41, 78, 205, 0.04) 0%, rgba(255, 76, 85, 0.04) 100%),
+    linear-gradient(#ffffff, #ffffff),
+    linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  background-origin: padding-box, padding-box, border-box;
+  background-clip: padding-box, padding-box, border-box;
+  box-shadow: 0 6px 18px rgba(34, 61, 135, 0.12);
+}
+
+.rhr-plan-icon-box {
+  width: 30px;
+  height: 30px;
+  border-radius: 50px;
+  background: #F1F3FC;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.rhr-plan-icon-img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.rhr-plan-check-badge {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  color: #ffffff;
+  font-size: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rhr-plan-name {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.rhr-plan-price {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2A2A2A;
+}
+
+.rhr-plan-unit {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: #9D9D9D;
+}
+
+/* Range Slider with Gradient Progress Track */
+.rhr-slider-wrap {
+  position: relative;
+  height: 22px;
+  display: flex;
+  align-items: center;
+}
+
+.rhr-slider-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 7px;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 1.1px solid #F1F3FC;
+  background-color: #F1F3FC;
+  appearance: none;
+  -webkit-appearance: none;
+  pointer-events: none;
+}
+
+.rhr-slider-progress::-webkit-progress-bar {
+  background-color: #F1F3FC;
+  border-radius: 9999px;
+}
+
+.rhr-slider-progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  border-radius: 9999px;
+}
+
+.rhr-slider-progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  border-radius: 9999px;
+}
+
+.rhr-range-input {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin: 0;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+.rhr-range-input:focus {
+  outline: none;
+}
+
+.rhr-range-input::-webkit-slider-runnable-track {
+  height: 6px;
+  background: transparent;
+}
+
+.rhr-range-input::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #223D87;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(34, 61, 135, 0.35);
+  margin-top: -6px;
+  transition: transform 0.15s ease;
+}
+
+.rhr-range-input::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.rhr-range-input::-moz-range-track {
+  height: 6px;
+  background: transparent;
+}
+
+.rhr-range-input::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #223D87;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(34, 61, 135, 0.35);
+}
+
+.rhr-slider-ticks {
+  font-size: 0.7rem;
+  color: #6D6D6D;
+}
+
+/* Support Radio List */
+.rhr-support-option {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  color: #2A2A2A;
+}
+
+.rhr-support-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.rhr-support-radio:checked {
+  border-color: #223D87;
+}
+
+.rhr-support-radio:checked::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+}
+
+/* Billing Cycle Segmented Control */
+.rhr-billing-track {
+  background: linear-gradient(90deg,
+      rgba(34, 61, 135, 0.08) 0%,
+      rgba(234, 54, 44, 0.08) 248.85%);
+  border-radius: 9999px;
+  padding: 0.3rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+
+.rhr-billing-tab {
+  border: none;
+  background: transparent;
+  border-radius: 9999px;
+  padding: 0.55rem 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #2A2A2A;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rhr-billing-tab-active {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(34, 61, 135, 0.12);
+}
+
+.rhr-billing-save-pill {
+  background: linear-gradient(90deg,
+      rgba(34, 61, 135, 0.1) 0%,
+      rgba(234, 54, 44, 0.1) 248.85%);
+  color: #223D87;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.12rem 0.45rem;
+  border-radius: 9999px;
+}
+
+/* Right Summary Column */
+.rhr-estimate-box {
+  background: linear-gradient(90deg,
+      rgba(34, 61, 135, 0.1) 0%,
+      rgba(234, 54, 44, 0.1) 248.85%);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.rhr-estimate-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #223D87;
+}
+
+.rhr-estimate-amount {
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  color: #2A2A2A;
+  line-height: 1.15;
+}
+
+.rhr-estimate-unit {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #9D9D9D;
+}
+
+.rhr-estimate-annual {
+  font-size: 0.8rem;
+  color: #9D9D9D;
+}
+
+.rhr-breakdown-box {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 0.9rem 1.15rem;
+}
+
+.rhr-breakdown-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  font-size: 0.8125rem;
+  color: #64748b;
+}
+
+.rhr-breakdown-row+.rhr-breakdown-row {
+  border-top: 1px solid #f1f5f9;
+}
+
+.rhr-breakdown-price {
+  font-weight: 600;
+  color: #2A2A2A;
+}
+
+.rhr-discount-banner {
+  background: #EAF9F3;
+  color: #008E69;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.rhr-discount-icon-wrap {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(0, 142, 105, 0.12);
+  color: #008E69;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rhr-discount-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.rhr-discount-sub {
+  font-size: 0.74rem;
+  opacity: 0.92;
+}
+
+.rhr-pricing-primary-btn {
+  width: 100%;
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #223D87 0%, #EA362C 248.85%);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.78rem 1.5rem;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  box-shadow: 0 8px 20px rgba(34, 61, 135, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rhr-pricing-primary-btn:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(34, 61, 135, 0.3);
+}
+
+.rhr-pricing-outline-btn {
+  width: 100%;
+  border: 1px solid #2A2A2A;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #2A2A2A;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.74rem 1.5rem;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+
+.rhr-pricing-outline-btn:hover {
+  background: #f8fafc;
+  color: #2A2A2A;
+}
+
+.rhr-pricing-disclaimer {
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: #9D9D9D;
 }
 
 /* ==========================================================================
@@ -1205,7 +1691,6 @@ body {
 }
 
 .rhr-faq-item {
-  border-bottom: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 1rem 1.15rem;
   transition: background-color 0.25s ease;

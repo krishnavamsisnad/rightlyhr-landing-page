@@ -4,6 +4,7 @@ import TrustedCompaniesSection from "@/components/TrustedCompaniesSection";
 import ReasonsSection from "@/components/ReasonsSection";
 import PlatformRolesSection from "@/components/PlatformRolesSection";
 import ClientsTestimonialsSection from "@/components/ClientsTestimonialsSection";
+import PricingCalculatorSection from "@/components/PricingCalculatorSection";
 import FaqSection from "@/components/FaqSection";
 import FooterSection from "@/components/FooterSection";
 
@@ -16,7 +17,9 @@ export default function Home() {
         <TrustedCompaniesSection />
         <ReasonsSection />
         <PlatformRolesSection />
+           <PricingCalculatorSection />
         <ClientsTestimonialsSection />
+     
         <FaqSection />
       </main>
       <FooterSection />
